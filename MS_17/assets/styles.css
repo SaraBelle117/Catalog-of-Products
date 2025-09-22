@@ -1,0 +1,15 @@
+/* Stylesheet */
+.card-body ul{
+    padding-left: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-body li{
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #555;
+}
