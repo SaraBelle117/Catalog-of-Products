@@ -38,8 +38,22 @@ Bio: Griffin is a software engineering student at Iowa State University. He has 
 
 ### FAQ
 
-_(Fill this section with at least 5 frequently asked questions and answers.)_
+Q: What Rubik's Cube sizes do you carry?
+A: We carry 2x2, 3x3, 4x4, 5x5, Pyraminx, and Megaminx.
+
+Q: How long does shipping take?
+A: Standard shipping is 3–7 business days within the continental US. Expedited options (1–3 days) are available at checkout. International shipping times vary by destination.
+
+Q: What is your refund policy?
+A: We accept returns within 30 days of delivery for unused items. Start a return via the Returns page. Refunds are processed within 5–10 business days after we receive the item.
+
+Q: How do I contact customer support?
+A: Use the contact form on the Contact page or email support@example.com
+. Our support hours are Mon–Fri, 9am–5pm local time.
+
+Q: Do you sell spare parts or stickers?
+A: Yes, we offer replacement stickers and select parts for popular speedcube models. Availability varies by model.
 
 ---
 
-**Reminder:** Each section must be filled in by your team before final submission on September 23, 2025
+
