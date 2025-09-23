@@ -35,7 +35,7 @@ Bio: Sara is a software engineering student at Iowa State University. Her hobbie
 - Griffin Volquartsen (griffinv@iastate.edu)
 Bio: Griffin is a software engineering student at Iowa State University. He has an interest in web-development, machine learning, and embedded systems. When he is not in class, he enjoys playing basketball and watching sports.
 
-
+ 
 ### FAQ
 
 Q: What Rubik's Cube sizes do you carry?
